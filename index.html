@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Employee Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1>Employee Management System</h1>
+
+    <!-- Add Employee -->
+    <form id="employeeForm">
+      <input type="text" id="name" placeholder="Employee Name" required />
+      <input type="text" id="role" placeholder="Role" required />
+      <input type="number" id="salary" placeholder="Salary" required />
+      <button type="submit">Add Employee</button>
+    </form>
+
+    <!-- Employee List -->
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Role</th>
+          <th>Salary</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="employeeList"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
